@@ -78,7 +78,7 @@ def image_generation_tab():
         
         if st.button("Generate Image") and prompt.strip():
             with st.spinner("Generating image..."):
-                headers = {"Authorization": f"Bearer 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"}
+                headers = {"Authorization": f"XXXXX"}
                 data = {"inputs": prompt}
                 response = requests.post(
                     "https://api-inference.huggingface.co/models/kothariyashhh/GenAi-Texttoimage",
@@ -233,4 +233,5 @@ image_processing_tab()
 image_generation_tab()
 resume_upgradation_tab()
 youtube_summarization_tab()
+
 
